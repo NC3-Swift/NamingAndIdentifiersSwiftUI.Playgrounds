@@ -7,7 +7,8 @@ Your friend is now running the town lottery, and you get **1/10 of the profit**!
 
  - 💰 The jackpot is **half** of the ticket money.
  - 🎯 Goal: get your cut to **$100 or more**.
-
+ */
+/*:
  - callout(Exercise ✍️): Change only these four values:
  */
 let ticketsSold = 1000

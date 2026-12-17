@@ -52,10 +52,12 @@ struct PetShowSign: View {
 PlaygroundPage.current.setLiveView(PetShowSign())
 /*:
  - Experiment: The news keeps coming in! Update the code **and** the sign for each change:
-   - 🐰 Another person is bringing a rabbit.
-   - 🐢 One of the turtles is sick and won’t come.
-   - 🐱 Another person is bringing a cat.
-   - 🐹 Someone is bringing a hamster (a mammal). Add a new comment and number for it.
+ */
+/*:
+ - 🐰 Another person is bringing a rabbit.
+ - 🐢 One of the turtles is sick and won’t come.
+ - 🐱 Another person is bringing a cat.
+ - 🐹 Someone is bringing a hamster (a mammal). Add a new comment and number for it.
  */
 /*:
 

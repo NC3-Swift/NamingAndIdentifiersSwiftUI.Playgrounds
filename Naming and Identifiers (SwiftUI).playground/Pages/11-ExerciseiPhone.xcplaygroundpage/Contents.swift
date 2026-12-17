@@ -9,7 +9,8 @@ How many minutes of video 🎬 can you fit on this phone?
  - 📂 **3 GB** is already used.
  - 🔢 1 GB is about **1000 MB**.
  - 🎬 1 minute of video takes **150 MB**.
-
+ */
+/*:
  - callout(Exercise ✍️): Write your own constants this time, no starter code! Name your final answer `minutesOfVideo`.\
  _Hint_: Do all your math in megabytes (MB).
  */
@@ -19,7 +20,7 @@ How many minutes of video 🎬 can you fit on this phone?
 /*:
  ---
  ### 🎬 Show Your Answer
- Delete the `/*` and `*/` lines to turn on the view.
+ Delete the opening and closing block comment marker lines to turn on the view.
  */
 /*
 struct StorageAnswer: View {

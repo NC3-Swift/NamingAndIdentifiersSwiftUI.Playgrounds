@@ -8,7 +8,8 @@ Good names make code easy to read, for you **and** for others.
  - ✅ `numberOfRabbits` says exactly what it is.
  - 🤔 `nr` means number of… rabbits? rats?
  - ❌ `n1` means… no idea.
-
+ */
+/*:
  - callout(Just for fun 🎉): Swift lets you use emoji as names! Here’s the pet show with emoji names.
  */
 let 🐰 = 8

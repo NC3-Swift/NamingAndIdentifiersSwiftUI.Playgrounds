@@ -48,11 +48,14 @@ struct PetShowSign: View {
 PlaygroundPage.current.setLiveView(PetShowSign())
 /*:
  - Experiment: Make these updates. Change **only** the `let` lines above.
-   - 🐰🐰 Two more people are bringing a rabbit.
-   - 🐱 One of the cats can’t make it.
-   - 🐢 The sick turtle feels better and is coming.
-   - 🐹 Another person is bringing a hamster.
-
+ */
+/*:
+ - 🐰🐰 Two more people are bringing a rabbit.
+ - 🐱 One of the cats can’t make it.
+ - 🐢 The sick turtle feels better and is coming.
+ - 🐹 Another person is bringing a hamster.
+ */
+/*:
  - callout(Tip 💡): You can do math right in the declaration: `let numberOfRabbits = 6 + 2`
 
 [Previous](@previous)  |  page 4 of 14  |  [Next: Typing Names and Autocompletion](@next)

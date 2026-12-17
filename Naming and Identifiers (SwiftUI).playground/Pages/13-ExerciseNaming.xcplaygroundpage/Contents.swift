@@ -28,7 +28,7 @@ let rhso = oc - lhso
 
  The truck below uses the old names. When you rename a constant, you’ll get an error 🛑 until you update the truck too. Every place that uses a name has to agree!
 
- - callout(Tip 💡): In Xcode, Control-click a name and choose **Refactor > Rename** to change it everywhere at once.
+ - callout(Tip 💡): Refactor > Rename doesn’t work in this playground. Rename each use manually here; in an Xcode project, Control-click a name and choose **Refactor > Rename** to change it everywhere at once.
  */
 struct TruckPlan: View {
     var body: some View {

@@ -11,7 +11,7 @@
  ### 🏋️ Exercises
  Practice makes it stick! The next pages are exercises.
 
- - callout(Turn on the view 💡): Some exercises have a view wrapped in `/*` and `*/`. Finish the exercise, then delete those two markers to see your answer come to life.
+ - callout(Turn on the view 💡): Some exercises have a view wrapped in block comment markers. Finish the exercise, then delete the opening and closing markers to see your answer come to life.
 
 [Previous](@previous)  |  page 9 of 14  |  [Next: Exercise: Putting on a Show](@next)
  */

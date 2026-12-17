@@ -39,7 +39,7 @@ let numberOfTickets = 150
 /*:
  ---
  ### 📊 Concert Report
- Delete the `/*` and `*/` lines to turn on the report. It uses these names:\
+ Delete the opening and closing block comment marker lines to turn on the report. It uses these names:\
  `numberOfTickets`, `ticketPrice`, `totalTicketValue`, `totalExpenses`, `totalIncomeOfShow`\
  Used different names? Change them in the report to match.
  */
