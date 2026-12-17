@@ -12,7 +12,8 @@ Programmers use code to solve problems, big and small.
  - 🏷 Give values **names** with `let`
  - 🐫 Write names in camel case
  - ✨ Watch a SwiftUI view update when you change one line
-
+ */
+/*:
  - Note: Pages with a live view show it after the page runs. Click ▶︎ at the bottom left of the editor.
 
 page 1 of 14  |  [Next: Pet Problem](@next)

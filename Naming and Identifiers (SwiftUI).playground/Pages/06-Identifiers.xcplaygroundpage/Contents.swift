@@ -22,10 +22,13 @@ let totalNumberOfAnimals = numberOfRabbits + numberOfCats + numberOfTurtles + nu
 let totalNumberOfMammals = numberOfRabbits + numberOfCats + numberOfHamsters
 /*:
  - Experiment: New pets are coming! Declare a new constant for each one, then add it to the totals.
-   - 🐷 A pot-bellied pig (a mammal)
-   - 🐟 A fish (not a mammal)
-   - 🐍 A snake (definitely not a mammal)
-
+ */
+/*:
+ - 🐷 A pot-bellied pig (a mammal)
+ - 🐟 A fish (not a mammal)
+ - 🐍 A snake (definitely not a mammal)
+ */
+/*:
  ---
  ### 🪧 Update the Sign
  The new animals’ lines are turned off with `//`. After you declare each constant, delete the `//` in front of its line. Use autocompletion so the names match!

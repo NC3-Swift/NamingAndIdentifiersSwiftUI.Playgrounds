@@ -15,15 +15,17 @@ let brushTeeth = 3
  - callout(Step 2 ➕): Add them all up in a constant named `totalMorningTime`. Does it match a real morning?
 
  - callout(Step 3 🗂): Make group totals:
-   - ✅ `haveToDoTime` for things you **have** to do
-   - ❤️ `likeToDoTime` for things you **like** to do
-   - 😐 Optional: a third group for things you don’t have to do **and** don’t like
+ */
+/*:
+ - ✅ `haveToDoTime` for things you **have** to do
+ - ❤️ `likeToDoTime` for things you **like** to do
+ - 😐 Optional: a third group for things you don’t have to do **and** don’t like
  */
 
 /*:
  ---
  ### 📊 My Morning Plan
- Delete the `/*` and `*/` lines to see your morning as a chart.
+ Delete the opening and closing block comment marker lines to see your morning as a chart.
  */
 /*
 struct MorningPlan: View {

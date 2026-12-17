@@ -13,7 +13,8 @@ let numberOfRabbits = 101
  - 🏷 **Constant:** a name for a value
  - 🆔 **Identifier:** the official word for a name
  - ⬅️ **Assignment operator:** `=` gives a value to a name
-
+ */
+/*:
  - Note: No need to memorize these! 🧠 You’ll keep seeing them, and they’re in the Glossary.
 
 [Previous](@previous)  |  page 8 of 14  |  [Next: Wrapping Up](@next)
