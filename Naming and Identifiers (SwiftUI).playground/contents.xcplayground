@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <playground version='6.0' target-platform='osx' display-mode='rendered' executeOnSourceChanges='true'>
     <pages>
-        <page name='01-Introduction'/>
-        <page name='02-Pet Problem'/>
-        <page name='03-Pet Problem Recap'/>
-        <page name='04-Naming Things'/>
-        <page name='05-Autocompletion'/>
-        <page name='06-Identifiers'/>
-        <page name='07-Good Names'/>
-        <page name='08-Programmer Talk'/>
-        <page name='09-Wrapping Up'/>
-        <page name='10-ExerciseShow'/>
-        <page name='11-ExerciseLottery'/>
-        <page name='12-ExerciseiPhone'/>
-        <page name='13-ExerciseMorning'/>
-        <page name='14-ExerciseNaming'/>
+        <page name='Introduction'/>
+        <page name='Pet Problem'/>
+        <page name='Pet Problem Recap'/>
+        <page name='Naming Things'/>
+        <page name='Autocompletion'/>
+        <page name='Identifiers'/>
+        <page name='Good Names'/>
+        <page name='Programmer Talk'/>
+        <page name='Wrapping Up'/>
+        <page name='09-ExerciseShow'/>
+        <page name='10-ExerciseLottery'/>
+        <page name='11-ExerciseiPhone'/>
+        <page name='12-ExerciseMorning'/>
+        <page name='13-ExerciseNaming'/>
     </pages>
 </playground>
